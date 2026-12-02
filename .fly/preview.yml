@@ -1,4 +1,6 @@
 build-command: npm ci
+keepalive: 4m
+wake-page: true
 services:
   web:
     start: exec npm start
