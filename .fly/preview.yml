@@ -3,4 +3,3 @@ services:
   web:
     start: exec npm start
     port: 8080
-    public: false
